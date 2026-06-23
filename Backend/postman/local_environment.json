@@ -1,0 +1,39 @@
+{
+  "id": "787c8b07-6bb9-4e44-8cb3-b1d683610ca5",
+  "name": "Local Environment",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:5000",
+      "type": "secret",
+      "enabled": true
+    },
+    {
+      "key": "dynamic_name",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "dynamic_email",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "dynamic_password",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "auth_token",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment",
+  "_postman_exported_at": "2026-06-13T07:55:00.000Z",
+  "_postman_exported_by": "0"
+}
